@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Pastas e arquivos locais fora do codigo-fonte principal
+Pcaps/
+Prints/
+mockups_ui/
+web_ui1.py

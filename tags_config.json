@@ -1,0 +1,133 @@
+{
+  "server": {
+    "plc_name": "MicroLogix Simulator",
+    "eip_host": "0.0.0.0",
+    "eip_port": 44818,
+    "web_host": "0.0.0.0",
+    "web_port": 8080
+  },
+  "files": {
+    "O0": {
+      "type": "O",
+      "size": 10
+    },
+    "I1": {
+      "type": "I",
+      "size": 10
+    },
+    "B3": {
+      "type": "B",
+      "size": 10
+    },
+    "T4": {
+      "type": "T",
+      "size": 10
+    },
+    "C5": {
+      "type": "C",
+      "size": 10
+    },
+    "N7": {
+      "type": "N",
+      "size": 20
+    },
+    "F8": {
+      "type": "F",
+      "size": 10
+    },
+    "L9": {
+      "type": "L",
+      "size": 10
+    },
+    "ST10": {
+      "type": "ST",
+      "size": 5
+    }
+  },
+  "tags": [
+    {
+      "name": "Motor_Liga",
+      "address": "B3:0/0",
+      "description": "Comando ligar motor (BOOL)",
+      "initial_value": false
+    },
+    {
+      "name": "Motor_Status",
+      "address": "B3:0/1",
+      "description": "Retorno motor ligado (BOOL)",
+      "initial_value": false
+    },
+    {
+      "name": "Sensor_Presenca",
+      "address": "B3:0/2",
+      "description": "Sensor de presenca na esteira (BOOL)",
+      "initial_value": true
+    },
+    {
+      "name": "Alarme_Geral",
+      "address": "B3:0/3",
+      "description": "Sinalizacao de alarme ativo (BOOL)",
+      "initial_value": false
+    },
+    {
+      "name": "Setpoint_Velocidade",
+      "address": "N7:0",
+      "description": "Setpoint de velocidade em RPM (INT 16-bit)",
+      "initial_value": 1200
+    },
+    {
+      "name": "Contagem_Pecas",
+      "address": "N7:1",
+      "description": "Contador de pecas produzidas (INT 16-bit)",
+      "initial_value": 42
+    },
+    {
+      "name": "Codigo_Estado",
+      "address": "N7:2",
+      "description": "Codigo de estado da maquina (INT 16-bit)",
+      "initial_value": 1
+    },
+    {
+      "name": "Temperatura_C",
+      "address": "F8:0",
+      "description": "Temperatura do processo em graus Celsius (REAL)",
+      "initial_value": 25.5
+    },
+    {
+      "name": "Pressao_Bar",
+      "address": "F8:1",
+      "description": "Pressao da linha em bar (REAL)",
+      "initial_value": 4.25
+    },
+    {
+      "name": "Nivel_Tanque",
+      "address": "F8:2",
+      "description": "Nivel do tanque em porcentagem (REAL)",
+      "initial_value": 68.0
+    },
+    {
+      "name": "Contador_Total",
+      "address": "L9:0",
+      "description": "Totalizador acumulado de producao (DINT 32-bit)",
+      "initial_value": 150000
+    },
+    {
+      "name": "Tempo_Operacao_s",
+      "address": "L9:1",
+      "description": "Tempo de operacao em segundos (DINT 32-bit)",
+      "initial_value": 3600
+    },
+    {
+      "name": "Mensagem_IHM",
+      "address": "ST10:0",
+      "description": "Mensagem de status para IHM (STRING)",
+      "initial_value": "SISTEMA PRONTO"
+    },
+    {
+      "name": "Receita_Atual",
+      "address": "ST10:1",
+      "description": "Nome da receita ativa (STRING)",
+      "initial_value": "PRODUTO_A"
+    }
+  ]
+}
