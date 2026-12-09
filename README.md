@@ -1,6 +1,6 @@
 # Simulador & Cliente CLP Rockwell (EtherNet/IP PCCC) em Python
 
-Ferramenta educacional em **Python puro** (sem dependências externas) que implementa os dois lados do protocolo **EtherNet/IP + CIP Execute PCCC (`0x4B`)** utilizado em CLPs Rockwell **MicroLogix (1100 / 1400)** e **SLC 5/05**:
+Ferramenta que implementa os dois lados do protocolo **EtherNet/IP + CIP Execute PCCC (`0x4B`)** utilizado em CLPs Rockwell **MicroLogix (1100 / 1400)** e **SLC 5/05**:
 
 - **Modo Simulador (Servidor TCP `:44818`)**: emula as tabelas de memória de um CLP Rockwell (`O`, `I`, `S`, `B`, `T`, `C`, `R`, `N`, `F`, `L`, `ST`), aceitando leituras e escritas de CLPs reais (via instrução `MSG`), supervisórios, gateways ou clientes EtherNet/IP.
 - **Modo Cliente (Originator)**: conecta-se diretamente a um CLP Rockwell real (ou ao próprio simulador) na porta `44818` para ler, monitorar em tempo real e escrever endereços PCCC, tanto pela **Interface Web** quanto por **linha de comando (CLI)** ou scripts Python.
